@@ -1,0 +1,90 @@
+:root {
+  color-scheme: light dark;
+  font: 14px system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  width: 260px;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+label {
+  align-items: start;
+  border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  cursor: pointer;
+  display: flex;
+  gap: 9px;
+  padding: 10px 0;
+}
+
+input {
+  accent-color: #1684c9;
+  margin: 3px 0 0;
+}
+
+small {
+  display: block;
+  margin-top: 3px;
+}
+
+#status:empty {
+  display: none;
+}
+
+summary {
+  border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  cursor: pointer;
+  font-weight: 600;
+  padding: 10px 0;
+}
+
+details label {
+  border: 0;
+  padding: 6px 0 6px 14px;
+}
+
+@media (min-width: 480px) {
+  body {
+    margin: 32px auto;
+    max-width: 420px;
+    width: auto;
+  }
+}
+
+.site-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.site-tabs button {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  padding: 5px 10px;
+}
+
+.site-tabs button[aria-selected="true"] {
+  border-color: #1684c9;
+  font-weight: 600;
+}
+
+.feed-link {
+  margin: 0 0 10px 22px;
+  font-size: 12px;
+}

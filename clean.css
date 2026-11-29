@@ -1,0 +1,19 @@
+.x-cleaner-hidden {
+  display: none !important;
+}
+
+.x-cleaner-sidebar-outlines :is(div, aside, section, hr):not(:has(input, [role="search"])) {
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.x-cleaner-image-toggle {
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 12px;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  margin: 6px 0;
+  padding: 6px 10px;
+}

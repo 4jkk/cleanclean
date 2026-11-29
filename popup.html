@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cleanclean</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="settings.js"></script>
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <h1>cleanclean</h1>
+  <div class="site-tabs" role="tablist" aria-label="Site preferences">
+    <button type="button" role="tab" id="x-tab" aria-controls="x-settings" aria-selected="true">X</button>
+    <button type="button" role="tab" id="reddit-tab" aria-controls="reddit-settings" aria-selected="false" tabindex="-1">Reddit</button>
+  </div>
+  <fieldset disabled id="x-settings" role="tabpanel" aria-labelledby="x-tab">
+    <label>
+      <input type="checkbox" name="followingOnly">
+      <span>Following only<small>Turn off to use For you on Home.</small></span>
+    </label>
+    <label><input type="checkbox" name="hideAds"> Hide promoted posts</label>
+    <label>
+      <input type="checkbox" name="hideAiImages">
+      <span>Collapse likely AI images<small>Uses AI disclosures in post text and image descriptions.</small></span>
+    </label>
+    <details open>
+      <summary>Sidebar panels</summary>
+      <label><input type="checkbox" name="hideHappening"> Hide What’s happening</label>
+      <label><input type="checkbox" name="hideYouMightLike"> Hide You might like</label>
+      <label><input type="checkbox" name="hideOtherSidebar"> Hide Who to follow and Premium suggestions</label>
+      <label><input type="checkbox" name="hideNews"> Hide Today’s News</label>
+      <label><input type="checkbox" name="hideGrokPromo"> Hide Get Grok Bot with X Premium</label>
+      <label><input type="checkbox" name="hideSidebarOutlines"> Hide sidebar card outlines</label>
+    </details>
+    <details>
+      <summary>Hide X buttons</summary>
+      <label><input type="checkbox" name="hideGrok"> Grok</label>
+      <label><input type="checkbox" name="hideCalls"> Call buttons in Chat</label>
+      <label><input type="checkbox" name="hideBookmarks"> Bookmarks and Save buttons</label>
+      <label><input type="checkbox" name="hideChat"> Chat / Messages shortcuts</label>
+      <label><input type="checkbox" name="hideLists"> Lists</label>
+      <label><input type="checkbox" name="hideCommunities"> Communities</label>
+      <label><input type="checkbox" name="hidePremium"> Premium shortcut</label>
+    </details>
+  </fieldset>
+  <fieldset disabled hidden id="reddit-settings" role="tabpanel" aria-labelledby="reddit-tab">
+    <label>
+      <input type="checkbox" name="redditFollowingOnly">
+      <span>Following only<small>Uses Reddit’s Following feed when available and hides marked Home recommendations.</small></span>
+    </label>
+    <p class="feed-link"><a href="https://www.reddit.com/settings/preferences" target="_blank" rel="noopener">Reddit’s Home feed settings</a></p>
+    <label><input type="checkbox" name="redditHideAds"> Hide promoted posts and ad panels</label>
+    <label>
+      <input type="checkbox" name="redditHideAiImages">
+      <span>Collapse likely AI images<small>Checks post titles, text, flair, and image descriptions.</small></span>
+    </label>
+    <details open>
+      <summary>Panels and suggestions</summary>
+      <label><input type="checkbox" name="redditHideSuggestions"> Hide community suggestions</label>
+      <label><input type="checkbox" name="redditHideTrends"> Hide trending panels</label>
+      <label><input type="checkbox" name="redditHideRecent"> Hide recent posts panel</label>
+      <label><input type="checkbox" name="redditHideOutlines"> Hide sidebar card outlines</label>
+    </details>
+    <details>
+      <summary>Hide Reddit buttons</summary>
+      <label><input type="checkbox" name="redditHideChat"> Chat</label>
+      <label><input type="checkbox" name="redditHideNotifications"> Notifications</label>
+      <label><input type="checkbox" name="redditHideSaved"> Saved and Save buttons</label>
+      <label><input type="checkbox" name="redditHidePremium"> Premium</label>
+      <label><input type="checkbox" name="redditHidePopular"> Popular and Explore</label>
+    </details>
+  </fieldset>
+  <p id="status" role="status"></p>
+</body>
+</html>

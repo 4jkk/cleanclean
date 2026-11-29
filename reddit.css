@@ -1,0 +1,41 @@
+[data-cleanclean-reddit-ads] :is(
+  shreddit-ad-post, shreddit-sidebar-ad, shreddit-comments-page-ad,
+  shreddit-comment-tree-ads, shreddit-post[is-promoted="true"]
+),
+[data-cleanclean-reddit-suggestions] :is(
+  in-feed-community-recommendations, shreddit-community-recommendations,
+  shreddit-popular-communities, shreddit-community-carousel
+),
+[data-cleanclean-reddit-trends] :is(
+  shreddit-trending-today, shreddit-trending-posts, shreddit-search-trending,
+  [data-testid="trending-today"], [data-testid="trending-carousel"]
+),
+[data-cleanclean-reddit-recent] :is(
+  shreddit-recent-posts, shreddit-recently-viewed-posts, [data-testid="recent-posts"]
+),
+[data-cleanclean-reddit-chat] :is(header, nav, [role="navigation"]) :is(
+  a[href="/chat"], a[href^="https://chat.reddit.com/"], button[aria-label="Chat" i],
+  #header-action-item-chat-button
+),
+[data-cleanclean-reddit-notifications] :is(header, nav, [role="navigation"]) :is(
+  a[href^="/notifications"], button[aria-label="Notifications" i],
+  #header-action-item-inbox-button
+),
+[data-cleanclean-reddit-saved] :is(
+  shreddit-save-button, [role="menuitem"][data-testid="save-button"],
+  :is(header, nav, [role="menu"]) a:is([href$="/saved/"], [href$="/saved"])
+),
+[data-cleanclean-reddit-premium] :is(header, nav, [role="navigation"], [role="menu"]) :is(
+  a[href="/premium"], a[href="/premium/"], a[href^="/premium?"]
+),
+[data-cleanclean-reddit-popular] :is(header, nav, [role="navigation"]) :is(
+  a[href="/r/popular"], a[href="/r/popular/"], a[href="/explore"], a[href="/explore/"]
+) {
+  display: none !important;
+}
+
+[data-cleanclean-reddit-outlines] :is(#right-sidebar, [data-testid="right-sidebar"])
+  :is(div, aside, section, faceplate-card, hr):not(:has(input, [role="search"])) {
+  border-color: transparent !important;
+  box-shadow: none !important;
+}

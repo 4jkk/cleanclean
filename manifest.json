@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "cleanclean",
+  "version": "0.5.0",
+  "description": "Customize your X and Reddit feeds and hide promoted posts, sidebar clutter, and likely AI images.",
+  "permissions": ["storage"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "cleanx@local",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "action": {
+    "default_title": "cleanclean",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "popup.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["settings.js", "ai-images.js", "content.js"],
+      "css": ["clean.css"]
+    },
+    {
+      "matches": ["https://www.reddit.com/*", "https://reddit.com/*"],
+      "js": ["settings.js", "ai-images.js", "reddit.js"],
+      "css": ["clean.css", "reddit.css"]
+    }
+  ]
+}
